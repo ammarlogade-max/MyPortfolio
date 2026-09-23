@@ -1,51 +1,50 @@
-Ammar Logade – Portfolio Website
-Welcome to the official portfolio of Ammar Logade, presenting his skills and achievements as a Front-End Developer & Prompt Engineer. This modern, responsive website is built using HTML, CSS, JavaScript, and Bootstrap, designed to showcase Ammar’s strengths to recruiters and freelance clients.
+# Ammar Logade — Portfolio
 
-🚀 Features
-Hero Section – Dynamic introduction with an engaging tagline and “Hire Me” button
+Full-Stack Developer & AI Application Engineer building practical web applications and AI-powered systems.
 
-About – Professional summary and education highlights
+## 🚀 What I Build
 
-Skills – Interactive progress bars for Front-End Development & Prompt Engineering
+- AI-powered web applications and LLM workflows
+- Full-stack SaaS and business platforms
+- Responsive React / Next.js applications
+- Data-driven dashboards and automation tools
+- E-commerce and production-oriented web systems
 
-Projects – Project cards with live demo links and concise descriptions
+## 🛠️ Tech Stack
 
-Certifications – Badges for top achievements
+**Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap
 
-Education – Timeline view of academic history
+**Backend:** Node.js, Express, Python, FastAPI
 
-Contact – Email, location, and social links; functional contact form
+**AI:** LLM applications, RAG, AI agents, prompt engineering
 
-Light/Dark Mode – Toggle in the navbar for theme customization
+**Databases:** PostgreSQL, Supabase, MongoDB, MySQL
 
-Animations – Smooth transitions, hover effects, and animated elements throughout
+**Deployment:** Vercel, Render, Netlify
 
-Mobile First – Fully responsive on any device
+## 🔥 Selected Projects
 
-🛠️ Tech Stack
-HTML
+| Project | Description |
+|---|---|
+| **SIF Sentinel** | AI-powered Serious Injury/Fatality precursor intelligence platform for industrial safety |
+| **InterviewOS AI** | Adaptive AI-powered technical and behavioral interview platform |
+| **GrailsOfficial** | Full-stack sneaker e-commerce platform with database, authentication, orders and payments |
+| **VoyageAI** | AI-powered freight forecasting and vessel-chartering decision-support platform |
+| **EduMentor AI** | Adaptive AI teacher focused on learner diagnosis and personalized instruction |
+| **Student Expense Analyzer** | Practical expense-analysis application with PWA capabilities |
 
-CSS
+## 🌐 Portfolio
 
-JavaScript
+Visit my portfolio to explore projects, skills and live applications.
 
-Bootstrap
+## 📌 About
 
-📋 Usage
-Clone the repository:
+I am a Computer Science & Engineering (AI & ML) student focused on building real-world software at the intersection of **full-stack development and AI**.
 
-bash
-git clone https://github.com/<your-username>/<repo-name>.git
-Open index.html in your browser.
+I prefer building complete systems — from frontend UX and APIs to databases, AI orchestration and deployment.
 
-Customize your social links or update content in the sections if needed.
+## 👨‍💻 Author
 
-🌐 Live Demo
-View Portfolio Website
+**Ammar Logade**
 
-👤 Author
-Ammar Logade
-Front-End Developer & Prompt Engineer
-Location: Neral, Maharashtra, India
-Email: ammarlogade@gmail.com
-
+GitHub: [@ammarlogade-max](https://github.com/ammarlogade-max)
